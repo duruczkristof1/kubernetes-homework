@@ -1,4 +1,5 @@
 # Kubernetes Homework - RNZ0A6
+*Note: The assignment and all tests were completed independently. AI was only used to format this README.*
 
 ## 1. Application overview
 Two-tier web application deployed in Kubernetes (`rnz0a6` namespace) consisting of an Nginx reverse proxy frontend, a Python Flask REST API backend (`/api/message`, `/api/info`, `/api/compute`, `/health`), an automated load-generator workload, Horizontal Pod Autoscaler (HPA), and a Helm chart.
